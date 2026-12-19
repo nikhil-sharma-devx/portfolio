@@ -90,7 +90,7 @@ export default function Hero() {
             <p>Year Exp.</p>
           </div>
           <div className="stat-item">
-            <h3>4+</h3>
+            <h3>6+</h3>
             <p>Projects</p>
           </div>
           <div className="stat-item">
